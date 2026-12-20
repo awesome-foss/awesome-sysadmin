@@ -263,6 +263,7 @@ Tools used to create diagrams of networks, flows, etc.
 - [Diagrams.net](https://app.diagrams.net/) - A.K.A. [Draw.io](https://app.diagrams.net/). Easy to use Diagram UI with a plethora of templates. ([Source Code](https://github.com/jgraph/drawio)) `Apache-2.0` `JavaScript/Docker`
 - [Kroki](https://kroki.io) - API for generating diagrams from textual descriptions. ([Source Code](https://github.com/yuzutech/kroki)) `MIT` `Java`
 - [Mermaid](https://mermaid-js.github.io/mermaid-live-editor/) - Javascript module with a unique, easy, shorthand syntax. Integrates into several other tools like Grafana. ([Source Code](https://github.com/mermaid-js/mermaid-live-editor)) `MIT` `Nodejs/Docker`
+- [Scanopy](https://scanopy.net) - Automated network documentation tool that discovers hosts, services and topology via SNMP, LLDP, CDP and ARP, and generates interactive network diagrams (physical, logical, workloads, applications). ([Demo](https://demo.scanopy.net), [Source Code](https://github.com/scanopy/scanopy)) `AGPL-3.0` `Rust/Docker`
 
 
 ### Distributed Filesystems
