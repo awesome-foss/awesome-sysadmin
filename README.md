@@ -135,6 +135,7 @@ Conversation-driven development and management.
 
 _See also: [/r/chatops](https://old.reddit.com/r/chatops)_
 
+- [Alook](https://alook.ai) - Open-source multiplayer team chat and ChatOps workspace connecting local coding agents (Claude Code, Codex, OpenCode) into shared channels with zero model markup. ([Source Code](https://github.com/alookai/alook)) `Apache-2.0` `TypeScript`
 - [Eggdrop](https://www.eggheads.org/) - The oldest Internet Relay Chat (IRC) bot still in active development. ([Source Code](https://github.com/eggheads/eggdrop)) `GPL-2.0` `C`
 - [Errbot](https://errbot.io/) - Plugin based chatbot designed to be easily deployable, extensible and maintainable. ([Source Code](https://github.com/errbotio/errbot)) `GPL-3.0` `Python`
 - [Hubot](https://hubot.github.com/) - A customizable, life embetterment robot. ([Source Code](https://github.com/hubotio/hubot)) `MIT` `Nodejs`
