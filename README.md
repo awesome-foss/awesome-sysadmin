@@ -233,6 +233,8 @@ Database servers.
 
 **Please visit [dbdb.io - Database of Databases](https://dbdb.io/)**
 
+_Related: [Metrics & Metric Collection](#metrics--metric-collection)_
+
 _See also: [awesome-selfhosted/Database Management](https://awesome-selfhosted.net/tags/database-management.html)_
 
 
@@ -411,6 +413,8 @@ Miscellaneous utilities and web interfaces for identity management systems.
 **[`^        back to top        ^`](#awesome-sysadmin)**
 
 IT [asset management](https://en.wikipedia.org/wiki/Asset_management) software.
+
+_Related: [Configuration Management Database](#configuration-management-database)_
 
 - [GLPI](https://www.glpi-project.org/) - Information Resource-Manager with an additional Administration Interface. ([Source Code](https://github.com/glpi-project/glpi)) `GPL-3.0` `PHP`
 - [OCS Inventory NG](https://ocsinventory-ng.org/) - Asset management and deployment solution for all devices in your IT Department. ([Source Code](https://github.com/OCSInventory-NG)) `GPL-2.0` `PHP/Perl`
